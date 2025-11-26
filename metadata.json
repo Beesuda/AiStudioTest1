@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Braina Web - AI Assistant",
+  "description": "A voice-controlled personal AI assistant powered by Gemini Live API. Capable of real-time conversation, dictation, and executing web-based automation tasks.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
